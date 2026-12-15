@@ -89,4 +89,4 @@ done | xargs -n3 bash -c \
 
 # Stamp of approval
 touch $empty_file
-aws s3 cp "$empty_file" "$bucket/$backup_base/$done_msg"
+aws s3 cp "$empty_file" "s3://$bucket/$backup_base/$done_msg"
